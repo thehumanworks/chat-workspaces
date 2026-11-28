@@ -1,0 +1,29 @@
+name "chat"
+bin "chat"
+about "Start a chat in a private workspace. Workspaces stay until you move or delete them."
+cmd "codex" help="Start codex in a new workspace" {
+    arg "[args]..." help="Passed unchanged to codex, including flags"
+}
+cmd "cursor-agent" help="Start cursor-agent in a new workspace" {
+    arg "[args]..." help="Passed unchanged to cursor-agent, including flags"
+}
+cmd "agent" help="Start agent in a new workspace" {
+    arg "[args]..." help="Passed unchanged to agent, including flags"
+}
+cmd "pi" help="Start pi in a new workspace" {
+    arg "[args]..." help="Passed unchanged to pi, including flags"
+}
+cmd "claude" help="Start claude in a new workspace" {
+    arg "[args]..." help="Passed unchanged to claude, including flags"
+}
+cmd "list" help="List workspace IDs, harnesses and UTC creation times, newest first"
+cmd "path" help="Print the absolute directory of a workspace" {
+    arg "<id>" help="Workspace ID from chat list"
+}
+cmd "promote" help="Move a closed workspace to a new path on the same filesystem; never overwrite" {
+    arg "<id>" help="Workspace ID from chat list"
+    arg "<destination>" help="New path under an existing directory"
+}
+cmd "discard" help="Permanently delete a closed workspace after you confirm its exact path" {
+    arg "<id>" help="Workspace ID from chat list"
+}
